@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>Bài tập – Toán 12</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<nav>
+  <a href="index.html">🏠 Trang chủ</a>
+  <a href="lythuyet.html">📘 Lý thuyết</a>
+  <a href="baitap.html">🎮 Bài tập</a>
+</nav>
+
+<header>
+  <h1>🎮 LUYỆN TẬP </h1>
+  <p>Làm từng câu – hiểu từng bước 😄</p>
+</header>
+
+<div class="container">
+
+  <!-- BÀI 1 -->
+  <div class="card exercise">
+    <h3>🧠 Câu 1. Tính đạo hàm</h3>
+    <p>Cho hàm số: <b>y = x³ − 2x</b></p>
+    <button class="btn-hint" onclick="goiY('g1')">💡 Gợi ý</button>
+    <p id="g1" class="feedback"></p>
+  </div>
+
+  <!-- BÀI 2 -->
+  <div class="card exercise">
+    <h3>🎯 Câu 2. Trắc nghiệm</h3>
+    <p>Đạo hàm của <b>y = x²</b> là:</p>
+    <div class="answer-group">
+      <button onclick="kiemTra(true,'t1')">A.2x</button>
+      <button onclick="kiemTra(false,'t1')">B.x²</button>
+    </div>
+    <p id="t1" class="feedback"></p>
+  </div>
+
+  <!-- BÀI 3 -->
+  <div class="card exercise">
+    <h3>📈 Câu 3. Hàm đồng biến</h3>
+    <p>Hàm số nào <b>đồng biến trên ℝ</b>?</p>
+    <div class="answer-group">
+      <button onclick="kiemTra(true,'t2')">A.y = x³</button>
+      <button onclick="kiemTra(false,'t2')">B.y = −x²</button>
+    </div>
+    <p id="t2" class="feedback"></p>
+  </div>
+
+  <!-- BÀI 4 -->
+  <div class="card exercise">
+    <h3>⛰️ Câu 4. Cực trị</h3>
+    <p>Hàm số nào có <b>hai điểm cực trị</b>?</p>
+    <div class="answer-group">
+      <button onclick="kiemTra(true,'t3')">A.y = x³ − 3x</button>
+      <button onclick="kiemTra(false,'t3')">B.y = x²</button>
+    </div>
+    <p id="t3" class="feedback"></p>
+  </div>
+
+  <!-- BÀI 5 -->
+  <div class="card exercise">
+    <h3>⚡ Câu 5. Đúng hay Sai?</h3>
+    <p>Muốn tìm cực trị, ta giải phương trình <b>y' = 0</b></p>
+    <div class="answer-group">
+      <button onclick="kiemTra(true,'t4')">✅ Đúng</button>
+      <button onclick="kiemTra(false,'t4')">❌ Sai</button>
+    </div>
+    <p id="t4" class="feedback"></p>
+  </div>
+
+</div>
+
+<footer>
+  © 2026 – Toán 12 | Học vui mỗi ngày 🎉
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
